@@ -1,0 +1,67 @@
+.ticket-form-container {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 30px;
+  background: #fdfdff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e0e4f1;
+}
+
+.ticket-form-title {
+  text-align: center;
+  font-size: 26px;
+  color: #0b3d91;
+  margin-bottom: 24px;
+  font-weight: 700;
+}
+
+.ticket-form label {
+  display: block;
+  margin-bottom: 16px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.ticket-form input,
+.ticket-form select,
+.ticket-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #c7d2fe;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.ticket-form input:focus,
+.ticket-form select:focus,
+.ticket-form textarea:focus {
+  border-color: #5a7cff;
+  box-shadow: 0 0 0 2px rgba(90, 124, 255, 0.2);
+}
+
+.ticket-form textarea {
+  resize: vertical;
+}
+
+.ticket-form button {
+  margin-top: 24px;
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #5a7cff, #8b5cf6);
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.ticket-form button:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
