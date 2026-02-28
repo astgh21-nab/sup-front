@@ -1,8 +1,15 @@
-let projects = [
-  { id: 1, name: "Website Redesign" },
-  { id: 2, name: "Mobile App" }
-];
+// src/services/projectService.js
 
-const getAll = () => Promise.resolve(projects);
+import axios from 'axios';
 
-export default { getAll };
+const PROJECT_URL = 'http://localhost:8080/api/user/authentication/projects/';
+
+const projectService = {
+    getAll: () => {
+        return axios
+            .get(PROJECT_URL)
+            .then((response) => response.data);
+    }
+};
+
+export default projectService;
